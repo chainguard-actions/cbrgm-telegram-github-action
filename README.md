@@ -17,6 +17,7 @@ Hardened by [Chainguard](https://www.chainguard.dev) from the upstream action at
 | v1.4.3 | [`v1.4.3`](https://github.com/chainguard-actions/cbrgm-telegram-github-action/tree/v1.4.3) | [`2417d98`](https://github.com/cbrgm/telegram-github-action/commit/2417d98b3a6d0237d18b92235720bbea95a9f245) | [`HARDENING.md`](https://github.com/chainguard-actions/cbrgm-telegram-github-action/blob/v1.4.3/HARDENING.md) |
 | v1.4.4 | [`v1.4.4`](https://github.com/chainguard-actions/cbrgm-telegram-github-action/tree/v1.4.4) | [`4fc20be`](https://github.com/cbrgm/telegram-github-action/commit/4fc20be04323c81a446e466424e81d24dca6626a) | [`HARDENING.md`](https://github.com/chainguard-actions/cbrgm-telegram-github-action/blob/v1.4.4/HARDENING.md) |
 | v1.4.5 | [`v1.4.5`](https://github.com/chainguard-actions/cbrgm-telegram-github-action/tree/v1.4.5) | [`9e589b1`](https://github.com/cbrgm/telegram-github-action/commit/9e589b1c6c058c2db611e16e589bc646921f1618) | [`HARDENING.md`](https://github.com/chainguard-actions/cbrgm-telegram-github-action/blob/v1.4.5/HARDENING.md) |
+| v1.4.6 | [`v1.4.6`](https://github.com/chainguard-actions/cbrgm-telegram-github-action/tree/v1.4.6) | [`afd311b`](https://github.com/cbrgm/telegram-github-action/commit/afd311b7e71b9c7648ff36da3fda6916b4317bb4) | [`HARDENING.md`](https://github.com/chainguard-actions/cbrgm-telegram-github-action/blob/v1.4.6/HARDENING.md) |
 
 ## Privacy
 
