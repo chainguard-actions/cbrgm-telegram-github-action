@@ -44,7 +44,7 @@ inputs:
 
 runs:
   using: 'docker'
-  image: 'docker://ghcr.io/cbrgm/telegram-github-action:v1@sha256:6631d765e4581acb9c1658e6f9dcb7ccd779e09be1dfa56239f7238d7a13a7f5'
+  image: "docker://ghcr.io/cbrgm/telegram-github-action:v1@sha256:6631d765e4581acb9c1658e6f9dcb7ccd779e09be1dfa56239f7238d7a13a7f5"
   args:
     - --token
     - ${{ inputs.token }}
